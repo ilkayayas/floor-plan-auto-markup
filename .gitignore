@@ -1,0 +1,21 @@
+# --- secrets (never commit real keys) ---
+.streamlit/secrets.toml
+.env
+.rfkey
+
+# --- test / demo artifacts (plans and overlays used for local testing) ---
+*.pdf
+*.png
+floorplan.mp4
+
+# --- python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- os / editor ---
+.DS_Store
+.idea/
+.vscode/

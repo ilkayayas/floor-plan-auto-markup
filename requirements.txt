@@ -1,0 +1,6 @@
+streamlit>=1.36
+pymupdf>=1.24
+opencv-python-headless>=4.9
+numpy>=1.26
+streamlit-image-coordinates>=0.1.9
+inference-sdk>=0.9
